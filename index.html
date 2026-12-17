@@ -344,6 +344,72 @@
   }
   .cross-link a { color: var(--text-primary); font-weight: 600; }
 
+  /* Contact form */
+  .contact-form {
+    max-width: 52ch;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 6px;
+  }
+  .contact-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-primary);
+  }
+  .contact-form input,
+  .contact-form textarea {
+    font: inherit;
+    font-size: 0.92rem;
+    padding: 9px 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--text-primary);
+    resize: vertical;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .contact-form .form-submit {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-size: 0.88rem;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    border: 1px solid var(--accent-ink);
+    cursor: pointer;
+  }
+  .contact-form .form-submit:hover { opacity: 0.92; }
+  .contact-form .form-submit:disabled { opacity: 0.6; cursor: default; }
+  .form-status {
+    font-size: 0.88rem;
+    padding: 10px 13px;
+    border-radius: 8px;
+    display: none;
+  }
+  .form-status.is-visible { display: block; }
+  .form-status.success {
+    background: #eefaf0;
+    border: 1px solid #b6e3bd;
+    color: #1d6b34;
+  }
+  .form-status.error {
+    background: #fdecec;
+    border: 1px solid #f3b9b8;
+    color: #a83433;
+  }
+
   ul.resources {
     list-style: none;
     margin: 0;
@@ -631,6 +697,7 @@
     <a class="part-link" href="#part-attorneys">Education Attorneys &amp; Advocates</a>
     <a class="part-link" href="#part-opwdd">OPWDD Application &amp; Enrollment</a>
     <a class="part-link" href="#part-activities">Community Activities &amp; Providers</a>
+    <a class="part-link" href="#contact">Contact</a>
   </div>
 </div>
 
@@ -642,7 +709,7 @@
     <div class="badge-row">
       <span class="pill">New York City / New York State</span>
       <span class="pill">Every resource labeled by payment type</span>
-      <span class="pill">Updated October 2026</span>
+      <span class="pill">Updated December 2026</span>
     </div>
     <div class="geo-note">
       <span class="geo-icon" aria-hidden="true">📍</span>
@@ -670,6 +737,10 @@
     <a class="hub-card" href="#part-activities" style="--accent: var(--slot-magenta); --accent-ink: #b8477a;">
       <h3>Community Activities &amp; Providers</h3>
       <p>Arts, sports, social-skills groups, therapy and medical providers, and camps/open play; crowdsourced by parents, organized by category.</p>
+    </a>
+    <a class="hub-card" href="#contact" style="--accent: var(--slot-red); --accent-ink: #a83433;">
+      <h3>Contact</h3>
+      <p>Got a question? Suggestion to add a resource? Correct a resource? Send me a message.</p>
     </a>
   </div>
 
@@ -1607,7 +1678,7 @@ https://clearviewschool.org
           <a class="link" href="https://weillcornell.org/pedsdev" target="_blank" rel="noopener">Weill Cornell Medicine: Child Development Program</a>
           <span class="tag">Self-pay / private insurance</span>
         </div>
-        <p class="note">505 East 70th St, Helmsley Tower, 3rd Floor. (646) 962-4303. Diagnostic evaluation and ongoing care for developmental delay, autism, language and motor-coordination disorders, and ADHD, with recommendations for therapy, schooling, and medication management; the program does not provide neuropsychological/psychoeducational testing directly.</p>
+        <p class="note">505 East 70th St, Helmsley Tower, 3rd Floor. (646) 962-4303. Diagnostic evaluation and ongoing care for developmental delay, autism, language and motor-coordination disorders, and ADHD, with recommendations for therapy, schooling, and medication management; the program does not provide neuropsychological/psychoeducational testing directly. Physicians include <a href="https://weillcornell.org/pooledisalvo" target="_blank" rel="noopener">Dr. Elizabeth Poole-Di Salvo, MD</a>; a parent reports she requires a referral from a Weill Cornell pediatrician before scheduling, though this isn't stated on the program's own site, so confirm current intake requirements directly.</p>
       </li>
       <li>
         <div class="res-top">
@@ -1649,7 +1720,35 @@ https://clearviewschool.org
           <a class="link" href="https://childmind.org/care/diagnostic-evaluations/" target="_blank" rel="noopener">Child Mind Institute: Diagnostic Evaluations</a>
           <span class="tag">Out-of-network · financial aid available</span>
         </div>
-        <p class="note">215 East 50th St. (212) 308-3118. Neuropsychological and educational testing, autism evaluation (including early childhood), ADHD assessment, learning disability evaluation, and speech/language assessment, for ages 1&ndash;25. Out-of-network provider offering superbills for insurance reimbursement, plus its own financial aid based on need. Neuropsychologists on staff include <a href="https://childmind.org/bio/laura-phillips-psyd-abpdn/" target="_blank" rel="noopener">Dr. Laura Phillips, PsyD</a> (board-certified in pediatric neuropsychology), <a href="https://childmind.org/bio/matthew-cruger-phd/" target="_blank" rel="noopener">Dr. Matthew Cruger, PhD</a>, <a href="https://childmind.org/bio/ken-schuster-psyd/" target="_blank" rel="noopener">Dr. Ken Schuster, PsyD</a> (sees children as young as 18 months), and Dr. Carla Mastroianni; request a specific clinician when scheduling if desired. (Also see the <a href="#activities-socialskills">PEERS Program and Social Anxiety Groups</a> under Community Activities &amp; Providers.)</p>
+        <p class="note">215 East 50th St. (212) 308-3118. Neuropsychological and educational testing, autism evaluation (including early childhood), ADHD assessment, learning disability evaluation, and speech/language assessment, for ages 1&ndash;25. Out-of-network provider offering superbills for insurance reimbursement, plus its own financial aid based on need. <a href="https://childmind.org/bio/matthew-pagirsky-psyd" target="_blank" rel="noopener">Dr. Matthew Pagirsky, PsyD</a> is a recommended provider there. Request a specific clinician when scheduling if desired. (Also see the <a href="#activities-socialskills">PEERS Program and Social Anxiety Groups</a> under Community Activities &amp; Providers.)</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://lauraphillipsneuropsych.com/" target="_blank" rel="noopener">Dr. Laura Phillips, PsyD, ABPdN (Laura Phillips Neuropsychology)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">414 East 75th St, 4th Floor, Manhattan (Upper East Side). (646) 347-2393. Board-certified pediatric neuropsychologist; comprehensive neuropsychological evaluations covering dyslexia, dyscalculia, ADHD, language disorders, autism, and acquired neurocognitive conditions. Confirm current insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://movingforwardpsychology.com/" target="_blank" rel="noopener">Dr. Matthew Cruger, PhD (Moving Forward Psychology)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">(646) 939-1153, matthew.cruger@movingforwardpsychology.com. Neuropsychological evaluations, academic interventions, therapy, and consultation/school placement support for learning disabilities and related mental health concerns. In-person and telehealth. Confirm current location and insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://bridginggapspsychology.com/about.html" target="_blank" rel="noopener">Dr. Ken Schuster, PsyD (Bridging Gaps Psychology)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">(609) 246-0221. Adjunct professor at NYU; neuropsychological evaluations for children, adolescents, and young adults covering learning disabilities, ADHD, and autism. Licensed in NY and NJ; confirm current location and insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://www.cmpsychology.org/" target="_blank" rel="noopener">CM Psychology &amp; Developmental Care</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">299 Broadway, Suite 804, Manhattan (Tribeca). (212) 951-1540. Neurodevelopmental care for children, adolescents, and young adults: individual therapy (CBT and play-based naturalistic developmental behavioral intervention for young children), parent coaching, and comprehensive neuropsychological, autism, ADHD, and psychoeducational testing. Team includes <a href="https://www.cmpsychology.org/our-team/" target="_blank" rel="noopener">Dr. Cynthia Martin, Dr. Margaret Dyson, Dr. Michelle Heyman, and Dr. Angelina Raver</a> and <a href="https://www.cmpsychology.org/our-team/carla-mastroianni/" target="_blank" rel="noopener">Dr. Carla Mastroianni</a>. Confirm current insurance acceptance directly.</p>
       </li>
       <li>
         <div class="res-top">
@@ -1747,7 +1846,7 @@ https://clearviewschool.org
           <a class="link" href="https://www.brightline.com/" target="_blank" rel="noopener">Brightline</a>
           <span class="tag">Self-pay / private insurance · does not accept Medicaid</span>
         </div>
-        <p class="note">Pediatric mental health provider (ages 0-18) offering therapy, psychiatry, and psychological testing, in person and via telehealth. NY locations in Brooklyn Heights, Columbus Circle, White Plains, Lake Success, and Albany. Accepts plans such as Aetna, Anthem, and Cigna, and provides superbills for other insurers, but as of this writing does not accept Medicaid, Healthfirst, Fidelis, or Metroplus, and is out-of-network with Carelon in NY; confirm current coverage directly, since this matters for Medicaid/OPWDD families in particular. (888) 255-7040, Monday-Friday, 8am-7pm ET.</p>
+        <p class="note">Pediatric mental health provider (ages 0-18) offering therapy, psychiatry, and psychological testing, in person and via telehealth. NY locations in Brooklyn Heights, Columbus Circle, White Plains, Lake Success, and Albany. Accepts plans such as Aetna, Anthem, and Cigna, and provides superbills for other insurers, but as of this writing does not accept Medicaid, Healthfirst, Fidelis, or Metroplus, and is out-of-network with Carelon in NY; confirm current coverage directly, since this matters for Medicaid/OPWDD families in particular. (888) 255-7040, Monday-Friday, 8am-7pm ET. Clinicians include <a href="https://www.brightline.com/providers/caroline-mendel-psyd/" target="_blank" rel="noopener">Dr. Caroline Mendel, PsyD</a>, Clinic Director, whose focus areas include anxiety, depression, ADHD, OCD, behavior challenges, and trauma.</p>
       </li>
       <li>
         <div class="res-top">
@@ -1762,6 +1861,69 @@ https://clearviewschool.org
           <span class="tag">Self-pay / private insurance · reported to accept DOE vouchers</span>
         </div>
         <p class="note">1751 Second Avenue, Manhattan. (917) 440-2827. Neuropsychological evaluations covering ADHD/executive function, autism, dyslexia and learning disabilities, and gifted/twice-exceptional (2e) profiles, plus school-admissions and private-school testing, testing accommodations (SAT/ACT/Bar/medical exams), and help navigating IEPs, 504 plans, and Independent Educational Evaluations (IEEs) within the NYC school system. Reported by parents to accept NYC DOE vouchers (RSAs) for independent educational evaluations; confirm current acceptance and insurance policy directly before booking.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://nyulangone.org/doctors/specialty/developmental-behavioral-pediatrician" target="_blank" rel="noopener">NYU Langone: Developmental &amp; Behavioral Pediatrics</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">Manhattan: <a href="https://nyulangone.org/doctors/1124180500/karen-m-hopkins" target="_blank" rel="noopener">Dr. Karen M. Hopkins, MD</a> (338 East 30th St, (212) 263-7455, and 462 First Ave, (212) 562-4313) and <a href="https://nyulangone.org/doctors/1740667989/yun-kuang-lai" target="_blank" rel="noopener">Dr. Yun-Kuang Lai, MD</a> (301 East 17th St, (212) 598-6205). Long Island: <a href="https://nyulangone.org/doctors/1518157254/romina-m-barros" target="_blank" rel="noopener">Dr. Romina M. Barros, MD</a> (Garden City and Hempstead, NY); parents report her practice is extremely hard to get into, so call early and ask about current wait times.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://doctors.columbia.edu/us/ny/new-york/jennifer-m-bain-md-phd-180-fort-washington-avenue" target="_blank" rel="noopener">Columbia University Irving Medical Center / NewYork-Presbyterian Morgan Stanley Children's Hospital: Division of Child Neurology</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">180 Fort Washington Ave (Harkness Pavilion), Manhattan. (646) 426-3876. A parent recommends <a href="https://doctors.columbia.edu/us/ny/new-york/jennifer-m-bain-md-phd-180-fort-washington-avenue" target="_blank" rel="noopener">Dr. Jennifer M. Bain, MD, PhD</a> specifically, but says the whole child neurology group there has been good.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://cham.org/specialties-and-programs/developmental-behavioral-pediatrics/our-team" target="_blank" rel="noopener">Children's Hospital at Montefiore (CHAM): Developmental-Behavioral Pediatrics</a>
+          <span class="tag">Self-pay / private insurance / Medicaid</span>
+        </div>
+        <p class="note">Bronx. Team includes <a href="https://cham.org/patients-families/find-a-doctor/lisa-h-shulman-md-1669538500" target="_blank" rel="noopener">Dr. Lisa H. Shulman, MD</a> and <a href="https://montefioreeinstein.org/profiles/1013073956/merryl-a-schechtman" target="_blank" rel="noopener">Dr. Merryl A. Schechtman, MD</a>; confirm current insurance acceptance and wait times directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://childrenshospital.northwell.edu/departments-services/pediatric-neurology" target="_blank" rel="noopener">Cohen Children's Medical Center (Northwell Health): Pediatric Neurology</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">Main site in New Hyde Park, Long Island; parents report a wait of roughly two years for a new-patient appointment there. A parent also reports a shorter wait at a Staten Island location, which couldn't be independently confirmed on Northwell's own site as of this writing, so ask directly about current Staten Island availability when you call.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <span class="link" style="border-bottom:none; cursor:default;">Dr. Theodora Andriotis, DO (pediatric neurology)</span>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">Directory listings show board certification in pediatric neurology. A parent reports seeing her out of Lenox Hill Hospital (Northwell Health), but an official practice bio page couldn't be located to confirm her current location, so confirm directly before booking.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://nyulangone.org/doctors/1346339140/david-a-horwitz" target="_blank" rel="noopener">Dr. David A. Horwitz, MD (NYU Langone Pediatric Associates of NYC)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">317 East 34th St, 3rd Floor, Manhattan, (212) 725-6300, and 20 Plaza St East, Brooklyn, (718) 857-5500. Board-certified general pediatrician recommended by a parent; his own profile lists general pediatrics rather than a developmental or neurology sub-specialty, so confirm directly whether he's the right fit for a developmental workup or primarily a referral source.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://cbwchc.org/doctors/angela-mei-chan" target="_blank" rel="noopener">Dr. Angela Chan, MD, MPH (Charles B. Wang Community Health Center)</a>
+          <span class="tag">Medicaid / sliding scale</span>
+        </div>
+        <p class="note">Chinatown and Flushing locations. A community health center pediatrician featured by Autism Speaks for her work with autistic patients and families; confirm current insurance acceptance and availability directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <span class="link" style="border-bottom:none; cursor:default;">Dr. Marci Silverman, MD (developmental pediatrics, Babylon, NY)</span>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">Long Island (Babylon). A parent reports a waitlist of roughly a year for a new appointment; no official practice website was found, so confirm current contact information, insurance, and wait time directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://flushinghospital.org/clinical-services/pediatric-developmental-and-behavioral-services/" target="_blank" rel="noopener">Flushing Hospital Medical Center: Pediatric Developmental and Behavioral Services</a>
+          <span class="tag">Self-pay / private insurance / Medicaid</span>
+        </div>
+        <p class="note">Queens. (718) 670-5213. Confirm current insurance acceptance, wait times, and intake process directly.</p>
       </li>
     </ul>
   </section>
@@ -3626,7 +3788,7 @@ https://clearviewschool.org
           <a class="link" href="https://www.evokepsych.com/" target="_blank" rel="noopener">Evoke Psychology: Kayla Samuels, LMSW, and team</a>
           <span class="tag">Self-pay / private insurance</span>
         </div>
-        <p class="note">185 Madison Avenue, 14th Floor, Manhattan. (917) 740-3096, info@evokepsych.com. Child, teen, and family therapy, parent coaching, DBT, and anxiety/OCD treatment. Confirm current insurance acceptance and fees directly (the practice offers a free consultation and a Good Faith Estimate).</p>
+        <p class="note">185 Madison Avenue, 14th Floor, Manhattan. (917) 740-3096, info@evokepsych.com. Child, teen, and family therapy, parent coaching, DBT, and anxiety/OCD treatment. Also reported to include Dr. Samar, Dr. Gottschall, and Dr. Michelle Thirkield, PsyD; full names for the first two couldn't be confirmed, so ask for them directly when calling. Confirm current insurance acceptance and fees directly (the practice offers a free consultation and a Good Faith Estimate).</p>
       </li>
       <li>
         <div class="res-top">
@@ -3697,6 +3859,41 @@ https://clearviewschool.org
           <span class="tag">Free · NYC</span>
         </div>
         <p class="note">57 W. 57th Street, Suite 912. (212) 676-7667, Connect@acs.nyc.gov. Free, voluntary programs through NYC's Administration for Children's Services, delivered via community-based agencies, to help families stay safely together: support for mental health, special medical needs, substance use, domestic violence, and exploited youth, plus aftercare and home-care services. Available regardless of immigration status and whether or not there's an open ACS case; call or email to be connected to a local provider.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://www.drjillemanuele.com/" target="_blank" rel="noopener">Dr. Jill Emanuele, PhD, ABPP (Urban Yin Psychology)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">34 West 27th St, 12th Floor, Manhattan. (646) 212-0324. Depression, anxiety, and complex mental health concerns in children, adolescents, and adults, using CBT, DBT, and mindfulness. Confirm current insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://www.cbc-psychology.com/" target="_blank" rel="noopener">CBC Psychology (Cognitive &amp; Behavioral Consultants)</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">Upper East Side (341 E 79th St), Upper West Side (320 Central Park West, Suite 1C), and White Plains (1 North Broadway, Suite 704); (212) 595-9559 NYC, (914) 385-1150 White Plains. Team includes <a href="https://www.cbc-psychology.com/cbc-staff/joanna-stern-psyd" target="_blank" rel="noopener">Dr. Joanna Stern, PsyD</a> (DBT, including DBT-C and RO-DBT, for adolescents and young adults with mood, anxiety, and personality disorders) and <a href="https://www.cbc-psychology.com/cbc-staff/rachel-busman-psyd-abpp" target="_blank" rel="noopener">Dr. Rachel Busman, PsyD, ABPP</a> (Senior Director, Child and Adolescent Anxiety &amp; Related Disorders Programs; CBT for anxiety, selective mutism, OCD, separation anxiety, social anxiety, and specific phobias). Telehealth also available. Confirm current insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://collaborativegrowthpsych.com/" target="_blank" rel="noopener">Dr. Janine Domingues, PhD (Collaborative Growth Psychological Services)</a>
+          <span class="tag">Out-of-network, superbills provided</span>
+        </div>
+        <p class="note">185 Madison Ave, 8th Floor, Manhattan (Midtown), and Paramus, NJ; (201) 632-1365. Founder; anxiety, OCD, trauma, grief, mood, and emotion regulation for children, teens, young adults, and families. Telehealth across NY, NJ, and PSYPACT states. Out-of-network, with superbills provided; does not bill insurance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://drstephaniealee.com/" target="_blank" rel="noopener">Dr. Stephanie A. Lee, PsyD</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">(646) 389-1276. ADHD, anxiety, autism, and related behavioral concerns; also PCIT-certified, with parent coaching and CBT. Serves NY, NJ, CT, MD, and other PSYPACT states via telehealth; no street address listed. Confirm current location and insurance acceptance directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://www.thrivetogetherpsych.com/" target="_blank" rel="noopener">Thrive Together Psychology</a>
+          <span class="tag">Self-pay / private insurance</span>
+        </div>
+        <p class="note">385 Prospect Ave, Suite 314, Hackensack, NJ. (845) 367-0977, ThriveTogetherPsych@gmail.com. ADHD, anxiety, behavior challenges, and highly sensitive kids; diagnostic evaluation, PCIT, parent training, CBT, and school consultations. A parent named the clinician here as "Dr. Leah Guterman," but the practice's own site currently lists a Dr. Leah Sugerman, PsyD, so confirm the current name and credentials directly before booking.</p>
       </li>
     </ul>
 
@@ -3917,6 +4114,27 @@ https://clearviewschool.org
         </div>
         <p class="note">A program space run by Extreme Kids &amp; Crew, a Brooklyn nonprofit serving children with disabilities and their families through play, arts, and community programming; this location is geared toward older, school-age kids (the organization's other spaces and programs serve younger children). The program's own page could not be read directly to confirm current hours, cost, or exact address; call (347) 410-6050 or email info@extremekidsandcrew.org to confirm before visiting.</p>
       </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://spaceclub.com/" target="_blank" rel="noopener">Space Club</a>
+          <span class="tag">Self-pay</span>
+        </div>
+        <p class="note">Indoor sensory playground with locations in Greenpoint (220 Newel St), Fort Greene (143 Waverly Ave), and DUMBO (254 Plymouth St); open play, parties, after-school, and summer camp. A mainstream business marketed as a sensory-friendly space rather than a disability-specific program; (212) 812-2996, confirm current hours, pricing, and accommodations directly.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://feroxathletics.com/" target="_blank" rel="noopener">Ferox Ninja Park</a>
+          <span class="tag">Self-pay</span>
+        </div>
+        <p class="note">Ninja-gym/obstacle-course open play, classes, camps, and parties, with locations in Greenpoint, Brooklyn; Long Island City, Queens; and DUMBO, Brooklyn. A mainstream program, not disability-specific; (347) 305-7448, ask directly about accommodations before booking.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://area53nyc.com/" target="_blank" rel="noopener">Area 53</a>
+          <span class="tag">Self-pay</span>
+        </div>
+        <p class="note">Entertainment venue with laser tag and mini bowling (DUMBO) and indoor paintball and an adventure/ropes-course park (Williamsburg). A mainstream commercial venue, not disability-specific; (347) 305-7448, ask directly about accommodations before booking.</p>
+      </li>
           </ul>
     <div class="tier-label">Queens</div>
     <ul class="resources">
@@ -3946,7 +4164,7 @@ https://clearviewschool.org
       </li>
     </ul>
     <details class="collapsible">
-      <summary class="tier-label">Outside NYC (Long Island, Westchester &amp; beyond) <span class="count-note">(4 providers)</span></summary>
+      <summary class="tier-label">Outside NYC (Long Island, Westchester &amp; beyond) <span class="count-note">(5 providers)</span></summary>
     <ul class="resources">
       <li>
         <div class="res-top">
@@ -3975,6 +4193,13 @@ https://clearviewschool.org
           <span class="tag">Self-Direction/IDGS · Suffolk</span>
         </div>
         <p class="note">Dew Drop Inn is a nonprofit community gathering space in Patchogue, Suffolk County, New York, that welcomes young people and adults of all abilities, with a particular focus on individuals with special needs. It offers social activities such as shared meals, music, and games intended to foster inclusion, friendship, and independence in a supportive community setting.</p>
+      </li>
+      <li>
+        <div class="res-top">
+          <a class="link" href="https://www.collaab.org/" target="_blank" rel="noopener">Collaab</a>
+          <span class="tag">White Plains, Westchester · adult program</span>
+        </div>
+        <p class="note">A 501(c)(3) nonprofit serving adults of all abilities with daytime academic classes, therapy sessions, job training and employment through a social enterprise, and social events. Serves adults, not children, so most useful here as a resource to keep in mind for the transition to adult services; 180 South Broadway, Ste 101, White Plains, NY 10605. Confirm current eligibility, cost, and intake directly.</p>
       </li>
     </ul>
     </details>
@@ -4072,12 +4297,35 @@ https://clearviewschool.org
     </details>
   </section>
 
+  <!-- ======================= CONTACT ======================= -->
+
+  <section class="step" id="contact" style="--accent: var(--slot-red); --accent-ink: #a83433;">
+    <h2>Contact</h2>
+    <p class="desc">Got a question? Suggestion to add a resource? Correct a resource? Send me a message.</p>
+    <form class="contact-form" id="contact-form" action="https://formspree.io/f/xwlovldv" method="POST">
+      <label for="contact-name">Name
+        <input type="text" id="contact-name" name="name" autocomplete="name" required>
+      </label>
+      <label for="contact-email">Email
+        <input type="email" id="contact-email" name="email" autocomplete="email" required>
+      </label>
+      <label for="contact-message">Message
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+      </label>
+      <input type="hidden" name="_subject" value="NYC Special Needs Dashboard: contact form submission">
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+      <button type="submit" class="form-submit">Send message</button>
+      <p class="form-status success" id="contact-success" role="status">Thanks, your message was sent. It will go straight to my inbox and I'll follow up if needed.</p>
+      <p class="form-status error" id="contact-error" role="alert">Something went wrong sending that. You can also reach out directly at <a href="https://ko-fi.com/tanzoren" target="_blank" rel="noopener">ko-fi.com/tanzoren</a> in the meantime.</p>
+    </form>
+  </section>
+
   <a class="back-to-top" href="#top">↑ Back to top</a>
 
   <footer>
     <p><strong>About this page:</strong> Compiled by a parent while going through the OPWDD application, evaluation, and school-placement process, to save other families some of the searching; drawing on official state and city sources plus community-shared lists (including a parent resource guide and an informal Manhattan special-education school comparison). It is offered as a starting point, not legal, medical, or benefits advice; always confirm current requirements, costs, wait times, and insurance/Medicaid acceptance directly with each organization, and with OPWDD, your DDRO, a Care Coordination Organization, or your school's CSE, since program details and web addresses do change.</p>
     <p>This page is updated weekly with new and corrected information.</p>
-    <p>Last compiled: August 2026. Updated October 2026.</p>
+    <p>Last compiled: August 2026. Updated December 2026.</p>
     <div class="kofi-row">
       <a class="kofi-btn" href="https://ko-fi.com/tanzoren" target="_blank" rel="noopener">☕ Support this project, buy me a Ko-Fi</a>
     </div>
@@ -4165,6 +4413,7 @@ https://clearviewschool.org
 
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('section.step[id]').forEach(function (sec) {
+      if (sec.id === 'contact') return;
       var h2 = sec.querySelector('h2');
       if (!h2) return;
       var btn = document.createElement('button');
@@ -4180,6 +4429,42 @@ https://clearviewschool.org
         btn.addEventListener('click', function () { printSection(sec.id); });
       }
       h2.insertAdjacentElement('afterend', btn);
+    });
+  });
+
+  // Contact form: submit via fetch so the visitor stays on this page (no redirect
+  // to a Formspree-hosted "thanks" page) and sees an inline success/error message.
+  document.addEventListener('DOMContentLoaded', function () {
+    var form = document.getElementById('contact-form');
+    if (!form) return;
+    var successEl = document.getElementById('contact-success');
+    var errorEl = document.getElementById('contact-error');
+    var submitBtn = form.querySelector('.form-submit');
+
+    form.addEventListener('submit', function (evt) {
+      evt.preventDefault();
+      successEl.classList.remove('is-visible');
+      errorEl.classList.remove('is-visible');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function (response) {
+        if (response.ok) {
+          form.reset();
+          successEl.classList.add('is-visible');
+        } else {
+          errorEl.classList.add('is-visible');
+        }
+      }).catch(function () {
+        errorEl.classList.add('is-visible');
+      }).finally(function () {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send message';
+      });
     });
   });
 </script>
